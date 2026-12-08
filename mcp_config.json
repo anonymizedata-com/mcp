@@ -1,0 +1,20 @@
+{
+  "mcpServers": {
+    "anonymizedata": {
+      "command": "npx",
+      "args": ["-y", "@anonymizedata/mcp"],
+      "env": {
+        "ANONYMIZEDATA_API_KEY": "${ANONYMIZEDATA_API_KEY}"
+      },
+      "variables": [
+        {
+          "name": "ANONYMIZEDATA_API_KEY",
+          "title": "AnonymizeData.com API Key",
+          "description": "Bearer API key (ad_live_...) from your AnonymizeData.com dashboard.",
+          "link": "https://anonymizedata.com/dashboard/api-keys"
+        }
+      ],
+      "timeoutSeconds": 600
+    }
+  }
+}

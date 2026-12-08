@@ -1,0 +1,33 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "anonymizedata",
+  "displayName": "AnonymizeData.com",
+  "version": "0.1.0",
+  "description": "Zero-LLM PII de-identification for text, PDFs, Office docs, and folders using deterministic HMAC surrogates and NIST SP 800-88 key shredding.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Anonymize all files in ./client-docs into ./client-docs-clean and show the compliance summary",
+    "Scrub PII from this contract PDF before analysis and preserve deterministic entity mapping",
+    "Shred the HMAC encryption key for my completed anonymization project and return the NIST audit ID"
+  ],
+  "author": {
+    "name": "AnonymizeData.com",
+    "email": "max@anonymizedata.com",
+    "url": "https://anonymizedata.com"
+  },
+  "homepage": "https://anonymizedata.com/docs/api#mcp",
+  "repository": "https://github.com/anonymizedata-com/mcp",
+  "license": "MIT",
+  "keywords": [
+    "anonymize",
+    "pii",
+    "de-identification",
+    "redaction",
+    "privacy",
+    "hipaa",
+    "gdpr",
+    "compliance",
+    "pdf",
+    "excel"
+  ]
+}
