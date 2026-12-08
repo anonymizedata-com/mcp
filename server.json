@@ -2,7 +2,7 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.anonymizedata-com/mcp",
   "title": "AnonymizeData.com MCP Server",
-  "description": "Zero-LLM local stdio MCP server for AnonymizeData.com: scrub PII from text, PDFs, Excel workbooks (keeping formulas), Word docs, and directories with deterministic HMAC-SHA256 surrogates.",
+  "description": "Zero-LLM MCP server to scrub PII from text, PDFs, Excel, Word & folders with HMAC surrogates.",
   "repository": {
     "url": "https://github.com/anonymizedata-com/mcp",
     "source": "github"

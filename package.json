@@ -6,7 +6,7 @@
   "homepage": "https://anonymizedata.com/docs/api#mcp",
   "repository": {
     "type": "git",
-    "url": "https://github.com/anonymizedata-com/mcp.git"
+    "url": "git+https://github.com/anonymizedata-com/mcp.git"
   },
   "bugs": {
     "url": "https://github.com/anonymizedata-com/mcp/issues"
@@ -19,7 +19,7 @@
   "main": "./dist/index.js",
   "types": "./dist/index.d.ts",
   "bin": {
-    "anonymizedata-mcp": "./dist/index.js"
+    "anonymizedata-mcp": "dist/index.js"
   },
   "files": [
     "dist",
