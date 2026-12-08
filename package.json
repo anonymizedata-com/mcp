@@ -1,6 +1,7 @@
 {
   "name": "@anonymizedata/mcp",
   "version": "0.1.0",
+  "mcpName": "io.github.anonymizedata-com/mcp",
   "description": "Local stdio Model Context Protocol (MCP) server for AnonymizeData.com — zero-LLM de-identification for text, files, and local directories.",
   "homepage": "https://anonymizedata.com/docs/api#mcp",
   "repository": {
@@ -22,7 +23,8 @@
   },
   "files": [
     "dist",
-    "README.md"
+    "README.md",
+    "LICENSE"
   ],
   "engines": {
     "node": ">=20.0.0"
